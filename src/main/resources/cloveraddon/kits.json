@@ -1,0 +1,271 @@
+{
+ "patri": {
+  "forms": [
+   "base",
+   "darkelf",
+   "blacklight"
+  ],
+  "skills": {
+   "base": [
+    "patri/skill/light_step",
+    "patri/skill/lumen_lance",
+    "patri/skill/prism_barrage",
+    "patri/skill/halo_ward",
+    "patri/skill/origin_flash"
+   ],
+   "darkelf": [
+    "patri/skill/darkelf/shadow_flicker",
+    "patri/skill/darkelf/black_ray",
+    "patri/skill/darkelf/eclipse_nova",
+    "patri/skill/darkelf/despair_chains",
+    "patri/skill/darkelf/dark_conquering_eon"
+   ],
+   "blacklight": [
+    "patri/skill/blacklight/palm_blacklight",
+    "patri/skill/blacklight/void_wings",
+    "patri/skill/blacklight/underworld_dispel",
+    "patri/skill/blacklight/four_palm_crush",
+    "patri/skill/blacklight/blacklight_cataclysm"
+   ]
+  },
+  "unlocks": [
+   [],
+   [
+    "light_step"
+   ],
+   [
+    "lumen_lance"
+   ],
+   [
+    "prism_barrage"
+   ],
+   [
+    "halo_ward"
+   ],
+   [],
+   [
+    "origin_flash"
+   ],
+   [
+    "patri_darkelf",
+    "shadow_flicker",
+    "black_ray",
+    "eclipse_nova",
+    "despair_chains",
+    "dark_conquering_eon"
+   ],
+   [],
+   [],
+   [
+    "patri_blacklight",
+    "palm_blacklight",
+    "void_wings",
+    "underworld_dispel",
+    "four_palm_crush",
+    "blacklight_cataclysm"
+   ],
+   [
+    "forms_mastery"
+   ]
+  ],
+  "formOf": {
+   "darkelf": [
+    1,
+    1
+   ],
+   "blacklight": [
+    2,
+    1
+   ]
+  },
+  "formAction": {
+   "1": "patri/transform/darkelf",
+   "2": "patri/transform/blacklight"
+  }
+ },
+ "magna": {
+  "forms": [
+   "base",
+   "soulchain",
+   "antimagic"
+  ],
+  "skills": {
+   "base": [
+    "magna/skill/exploding_fireball",
+    "magna/skill/exploding_buckshot",
+    "magna/skill/grand_slam",
+    "magna/skill/flame_rope_binding",
+    "magna/skill/extreme_killing_vanishing_fireball"
+   ],
+   "soulchain": [
+    "magna/skill/soulchain/rune_array",
+    "magna/skill/soulchain/soul_chain_fireball",
+    "magna/skill/soulchain/chain_yank",
+    "magna/skill/soulchain/knuckleduster_barrage",
+    "magna/skill/soulchain/smash_injustice"
+   ],
+   "antimagic": [
+    "magna/skill/antimagic/anti_magic_ignition",
+    "magna/skill/antimagic/anti_flame_knuckle",
+    "magna/skill/antimagic/nullifying_chain",
+    "magna/skill/antimagic/anti_magic_barrage",
+    "magna/skill/antimagic/anti_magic_slam"
+   ]
+  },
+  "unlocks": [
+   [],
+   [
+    "exploding_fireball"
+   ],
+   [
+    "exploding_buckshot"
+   ],
+   [
+    "grand_slam"
+   ],
+   [
+    "flame_rope_binding"
+   ],
+   [],
+   [
+    "extreme_killing_vanishing_fireball"
+   ],
+   [
+    "magna_soulchain",
+    "rune_array",
+    "soul_chain_fireball",
+    "chain_yank",
+    "knuckleduster_barrage",
+    "smash_injustice"
+   ],
+   [],
+   [],
+   [
+    "magna_antimagic",
+    "anti_magic_ignition",
+    "anti_flame_knuckle",
+    "nullifying_chain",
+    "anti_magic_barrage",
+    "anti_magic_slam"
+   ],
+   [
+    "forms_mastery"
+   ]
+  ],
+  "formOf": {
+   "soulchain": [
+    1,
+    1
+   ],
+   "antimagic": [
+    2,
+    1
+   ]
+  },
+  "formAction": {
+   "1": "magna/transform/soulchain",
+   "2": "magna/transform/antimagic"
+  }
+ },
+ "solene": {
+  "forms": [
+   "base",
+   "manazone",
+   "solaris",
+   "lunaris"
+  ],
+  "skills": {
+   "base": [
+    "solene/skill/sunspark_volley",
+    "solene/skill/crescent_wave",
+    "solene/skill/sun_veil",
+    "solene/skill/moonlit_snare",
+    "solene/skill/twilight_judgement"
+   ],
+   "manazone": [
+    "solene/skill/manazone/zone_expansion",
+    "solene/skill/manazone/zone_strike",
+    "solene/skill/manazone/solar_prominence",
+    "solene/skill/manazone/lunar_tide",
+    "solene/skill/manazone/eclipse_collapse"
+   ],
+   "solaris": [
+    "solene/skill/solaris/helios_pierce",
+    "solene/skill/solaris/solar_purge",
+    "solene/skill/solaris/corona_halo",
+    "solene/skill/solaris/sunwing_charge",
+    "solene/skill/solaris/solar_judgement"
+   ],
+   "lunaris": [
+    "solene/skill/lunaris/crescent_rend",
+    "solene/skill/lunaris/dark_vortex",
+    "solene/skill/lunaris/moonveil_step",
+    "solene/skill/lunaris/silver_tempest",
+    "solene/skill/lunaris/lunar_eclipse"
+   ]
+  },
+  "unlocks": [
+   [],
+   [
+    "sunspark_volley"
+   ],
+   [
+    "crescent_wave"
+   ],
+   [
+    "sun_veil"
+   ],
+   [
+    "moonlit_snare"
+   ],
+   [],
+   [
+    "twilight_judgement"
+   ],
+   [
+    "solene_manazone",
+    "zone_expansion",
+    "zone_strike",
+    "solar_prominence",
+    "lunar_tide",
+    "eclipse_collapse"
+   ],
+   [],
+   [],
+   [
+    "solene_eclipse",
+    "helios_pierce",
+    "solar_purge",
+    "corona_halo",
+    "sunwing_charge",
+    "solar_judgement",
+    "crescent_rend",
+    "dark_vortex",
+    "moonveil_step",
+    "silver_tempest",
+    "lunar_eclipse"
+   ],
+   [
+    "forms_mastery"
+   ]
+  ],
+  "formOf": {
+   "manazone": [
+    1,
+    1
+   ],
+   "solaris": [
+    2,
+    2
+   ],
+   "lunaris": [
+    2,
+    1
+   ]
+  },
+  "formAction": {
+   "1": "solene/transform/manazone",
+   "2": "solene/transform/lunaris"
+  }
+ }
+}
